@@ -1,5 +1,5 @@
 # Autonomous Mobile Robot Simulation (ROS 2 & Nav2)
-![Robot Preview](robot_preview.png)
+![Robot Preview](Screenshot 2026-12-13 082237.png)
 
 An autonomous differential-drive mobile robot simulation developed using **ROS 2 Jazzy** and **Gazebo Harmonic**. The project includes 3D robot modeling, sensor integration, SLAM mapping, and autonomous navigation.
 
